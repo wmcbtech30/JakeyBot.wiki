@@ -1,0 +1,65 @@
+Jakey offers variety of models from Google, as well as other providers such as OpenAI, Mistral, Anthropic, and more.
+
+Currently Jakey supports models that is using commercially managed APIs, supports caching, and lower pricing. You can also provide your own API keys within the `dev.env` file or through environment variables according to the documentation of the SDK.
+
+Keep in mind that some models may not be available without its respective client SDKs installed and will throw an `AttributeError` if trying to use the model that isn't yet available.
+
+## History and model usage
+Because the APIs are different and doesn't use a unified solution like LangChain, conversation history are separated and branched while function calling name and prompt count remains shared. 
+
+For example, telling Gemini your name is John Smith would only make Gemini remember it as you use that model while GPT-4o doesn't remember what you've discussed with Gemini. Tool results, image inputs are also separated. Running `/sweep` command wipes all conversation across models.
+
+## Available Jakey Models
+The following models are available for use with Jakey, keep in mind that some models have its own limitations so choose what's best for your needs.
+
+### Gemini 1.5
+Gemini 1.5 Pro and Flash offers the longest context window with balanced intelligence and speed with 1-2 million input tokens. This is the default model Jakey uses due to versatility. Here you can use Jakey with the following use cases:
+- Analyze long and complex PDFs complete with images and retains its fidelity utilizing for the model to see, with long context
+- Get specific excerpts of a certain video clip
+- Transcribe or describe audio files with fraction of speed
+- Chat tasks that require attention and memory retention
+- Creative writing tasks
+
+Available model versions:
+- `gemini-1.5-pro-002`
+- `gemini-1.5-flash-002`
+- `gemini-1.5-flash-8b`
+- `gemini-1.5-pro-001`
+- `gemini-1.5-flash-001`
+
+Capabilities:  
+**Supports file attachments and multimodality:** Yes (through files api) \
+**Supports tools:** Yes
+
+### GPT-4o
+GPT-4o offers the intelligence of GPT-4 and GPT-4 turbo (on par with Gemini 1.5 Flash May 2024 version for mini) with multimodal capabilities with a fraction of a price, in this version as opposed to the ChatGPT version of these models, it supports full 128K context window with multimodalities for both models, unlike the Free and Plus versions of ChatGPT where it is downscaled to 32K soft limit for input tokens. You can use this model with certain use cases such as:
+- Get help with questions such as math and coding
+- Extract text from images
+- Draft certain types of data such as for content creation
+- Summarize and get insights of a certain topic
+
+Available model versions:
+- `gpt-4o-2024-08-06`
+- `gpt-4o-mini-2024-07-18`
+
+Capabilities:  
+**Supports file attachments and multimodality:** Yes (only images) \
+**Supports tools:** No (but natively supported by the model)
+
+It supports variety of data inputs such as images, audio, video, and PDF documents with its fidelity retained, as well as other types like HTML, Python, JavaScript, Markdown, CSV, and other common text files.
+
+Currently GPT-4o only supports image inputs, with audio input and output coming soon.
+
+### Mistral
+Jakey offers mistral models and its superior for language and coding specific tasks as well of its reasoning capabilities but it remains on-par with other commercial models like GPT-4o
+- Gather insights of specific information
+- Assist with natural language tasks that involves multilingual capabilities
+- Get help with coding and draft code
+
+Available model versions:
+- `mistral-large-latest` (Large 2)
+- `codestral-latest`
+
+Capabilities:  
+**Supports file attachments and multimodality:** No \
+**Supports tools:** No (but natively supported by the model)
