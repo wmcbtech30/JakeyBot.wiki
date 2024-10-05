@@ -70,4 +70,4 @@ Capabilities:
 **Supports file attachments and multimodality:** No \
 **Supports tools:** No (but natively supported by the model)
 
-\*Codestral does not support system instructions
+\*Codestral does not support system instructions by default to optimize context length for code
