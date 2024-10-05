@@ -27,6 +27,8 @@ Available model versions:
 - `gemini-1.5-pro-001`
 - `gemini-1.5-flash-001`
 
+Input token limit: 1,000,000 tokens (for flash) and 2,000,000 (for pro)
+
 Capabilities:  
 **Supports file attachments and multimodality:** Yes (through files api) \
 **Supports tools:** Yes
@@ -41,6 +43,8 @@ GPT-4o offers the intelligence of GPT-4 and GPT-4 turbo (on par with Gemini 1.5 
 Available model versions:
 - `gpt-4o-2024-08-06`
 - `gpt-4o-mini-2024-07-18`
+
+Input token limit: 128,000
 
 Capabilities:  
 **Supports file attachments and multimodality:** Yes (only images) \
@@ -58,8 +62,12 @@ Jakey offers mistral models and its superior for language and coding specific ta
 
 Available model versions:
 - `mistral-large-latest` (Large 2407)
-- `codestral-latest`
+- `codestral-latest` \*
+
+Input token limit: 128,000 (for Large 2407) and 32,000 (for Codestral)
 
 Capabilities:  
 **Supports file attachments and multimodality:** No \
 **Supports tools:** No (but natively supported by the model)
+
+\*Codestral does not support system instructions
