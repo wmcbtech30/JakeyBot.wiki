@@ -51,7 +51,7 @@ It supports variety of data inputs such as images, audio, video, and PDF documen
 Currently GPT-4o only supports image inputs, with audio input and output coming soon.
 
 ### Mistral
-Jakey offers mistral models and its superior for language and coding specific tasks as well of its reasoning capabilities but it remains on-par with other commercial models like GPT-4o
+Jakey offers mistral models and its superior for language and coding specific tasks as well of its reasoning capabilities but it remains on-par with other commercial models like GPT-4o and outclassed by Claude 3.5 sonnet
 - Gather insights of specific information
 - Assist with natural language tasks that involves multilingual capabilities
 - Get help with coding and draft code
