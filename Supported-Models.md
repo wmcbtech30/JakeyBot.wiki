@@ -57,7 +57,7 @@ Jakey offers mistral models and its superior for language and coding specific ta
 - Get help with coding and draft code
 
 Available model versions:
-- `mistral-large-latest` (Large 2)
+- `mistral-large-latest` (Large 2407)
 - `codestral-latest`
 
 Capabilities:  
