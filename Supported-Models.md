@@ -33,6 +33,9 @@ Capabilities:
 **Supports file attachments and multimodality:** Yes (through files api) \
 **Supports tools:** Yes
 
+It supports variety of data inputs such as images, audio, video, and PDF documents with its fidelity retained, as well as other types like HTML, Python, JavaScript, Markdown, CSV, and other common text files.
+
+
 ### GPT-4o
 GPT-4o offers the intelligence of GPT-4 and GPT-4 turbo (on par with Gemini 1.5 Flash May 2024 version for mini) with multimodal capabilities with a fraction of a price, in this version as opposed to the ChatGPT version of these models, it supports full 128K context window with multimodalities for both models, unlike the Free and Plus versions of ChatGPT where it is downscaled to 32K soft limit for input tokens. You can use this model with certain use cases such as:
 - Get help with questions such as math and coding
@@ -49,8 +52,6 @@ Input token limit: 128,000
 Capabilities:  
 **Supports file attachments and multimodality:** Yes (only images) \
 **Supports tools:** No (but natively supported by the model)
-
-It supports variety of data inputs such as images, audio, video, and PDF documents with its fidelity retained, as well as other types like HTML, Python, JavaScript, Markdown, CSV, and other common text files.
 
 Currently GPT-4o only supports image inputs, with audio input and output coming soon.
 
