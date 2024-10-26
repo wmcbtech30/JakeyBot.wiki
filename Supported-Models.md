@@ -72,9 +72,9 @@ Claude 3.5 Sonnet and 3.5 Sonnet (New) offers wide range of capabilities includi
 - Image analysis tasks
 
 Available model versions:
-- `claude-3.5-sonnet` - Points to the latest version with `-latest` prefix.
-- `claude-3.5-sonnet-20241022` - Latest upgraded version of the 3.5 Sonnet, aliased with the `-latest` prefix.
-- `claude-3.5-sonnet-20240620` - The original version of 3.5 Sonnet.
+- `claude-3-5-sonnet-latest` - Points to the latest version with `-latest` prefix.
+- `claude-3-5-sonnet-20241022` - Latest upgraded version of the 3.5 Sonnet, aliased with the `-latest` prefix.
+- `claude-3-5-sonnet-20240620` - The original version of 3.5 Sonnet.
 - `claude-3-haiku` - Points to latest `20240307` prefix.
 
 Input token limit: 200,000
