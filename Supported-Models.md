@@ -93,7 +93,8 @@ Jakey offers mistral models and its superior for language and coding specific ta
 - Get help with coding and draft code
 
 Available model versions:
-- `mistral-large-latest` (Large 2407)
+- `mistral-large-2407`
+- `open-mixtral-8x7b`
 - `codestral-latest` \*
 
 Input token limit: 128,000 (for Large 2407) and 32,000 (for Codestral)
