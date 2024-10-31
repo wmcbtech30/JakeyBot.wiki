@@ -105,3 +105,5 @@ Capabilities:
 **Hosted at:** Le Platforme, OpenRouter
 
 \*Codestral does not support system instructions by default to optimize context length for code
+
+## Table breakdown
