@@ -7,13 +7,14 @@ Currently Jakey supports models that is using commercially managed APIs, support
 It uses LiteLLM for simplified model management and unified inferencing without the need of installing per-model SDKs, while Gemini uses the official SDK.
 OpenAI, Anthropic, Mistral models supports OpenRouter proxies when set and provided the provider API keys are not set.
 
-To see the models live, use `/models` command.
+To see the models live, use `/model list` command and set the default model with `/model set` command when using the Jakey @ experience
 
 ## History and model usage
 Because the APIs are different and doesn't use a unified solution like LangChain, conversation history are separated and branched while function calling name and prompt count remains shared. 
 
 For example, telling Gemini your name is John Smith would only make Gemini remember it as you use that model while GPT-4o doesn't remember what you've discussed with Gemini. Tool results, image inputs are also separated. Running `/sweep` command wipes all conversation across models.
 
+Please see the [table comparison](#table_comparison) below to see the breakthroughs
 ## Available Jakey Models
 The following models are available for use with Jakey, keep in mind that some models have its own limitations so choose what's best for your needs.
 
@@ -32,15 +33,6 @@ Available model versions:
 - `gemini-1.5-pro-001`
 - `gemini-1.5-flash-001`
 
-Input token limit: 1,000,000 tokens (for flash) and 2,000,000 (for pro)
-
-Capabilities:  
-**Supports file attachments and multimodality:** Yes (through files api) \
-**Supports tools:** Yes \
-**Hosted at:** Google Generative Language API
-
-It supports variety of data inputs such as images, audio, video, and PDF documents with its fidelity retained, as well as other types like HTML, Python, JavaScript, Markdown, CSV, and other common text files.
-
 ### GPT-4o
 GPT-4o offers the intelligence of GPT-4 and GPT-4 turbo (on par with Gemini 1.5 Flash May 2024 version for mini) with multimodal capabilities with a fraction of a price, in this version as opposed to the ChatGPT version of these models, it supports full 128K context window with multimodalities for both models, unlike the Free and Plus versions of ChatGPT where it is downscaled to 32K soft limit for input tokens. You can use this model with certain use cases such as:
 - Get help with questions that requires broader knowledge
@@ -51,13 +43,6 @@ GPT-4o offers the intelligence of GPT-4 and GPT-4 turbo (on par with Gemini 1.5 
 Available model versions:
 - `gpt-4o` - points to `gpt-4o-2024-08-06`
 - `gpt-4o-mini` - `gpt-4o-mini-2024-07-18`
-
-Input token limit: 128,000
-
-Capabilities:  
-**Supports file attachments and multimodality:** Yes (only images) \
-**Supports tools:** No (but natively supported by the model) \
-**Hosted at:** OpenAI API, your custom OpenAI API endpoint, and OpenRouter
 
 Currently GPT-4o only supports image inputs, with audio input and output coming soon.
 
@@ -77,15 +62,6 @@ Available model versions:
 - `claude-3-5-sonnet-20240620` - The original version of 3.5 Sonnet.
 - `claude-3-haiku` - Points to latest `20240307` prefix.
 
-Input token limit: 200,000
-
-Capabilities:  
-**Supports file attachments and multimodality:** Yes (only images) \
-**Supports tools:** No (but natively supported by the model) \
-**Hosted at:** Anthropic API, OpenRouter
-
-System instructions is the only cached prompt when using these models.
-
 ### Mistral
 Jakey offers mistral models and its superior for language and coding specific tasks as well of its reasoning capabilities but it remains on-par with other commercial models like GPT-4o and outclassed by Claude 3.5 sonnet
 - Gather insights of specific information
@@ -95,23 +71,14 @@ Jakey offers mistral models and its superior for language and coding specific ta
 Available model versions:
 - `mistral-large-2407`
 - `open-mixtral-8x7b`
-- `codestral-latest` \*
+- `codestral-latest`
 
-Input token limit: 128,000 (for Large 2407) and 32,000 (for Codestral)
-
-Capabilities:  
-**Supports file attachments and multimodality:** No \
-**Supports tools:** No (but natively supported by the model) \
-**Hosted at:** Le Platforme, OpenRouter
-
-\*Codestral does not support system instructions by default to optimize context length for code
-
-## Table breakdown
-| Models                                                                                                      | Context size                       | Supports file attachments                                                        | Supports tools | Provider  | Endpoint                                                    |
-|-------------------------------------------------------------------------------------------------------------|------------------------------------|----------------------------------------------------------------------------------|----------------|-----------|-------------------------------------------------------------|
-| Gemini 1.5 Pro<br>Gemini 1.5 Flash<br>Gemini 1.5 Pro (001)<br>Gemini 1.5 Flash (001)<br>Gemini 1.5 Flash 8B | Pro: 2,000,000<br>Flash: 1,000,000 | Yes<br>- Images<br>- Audio<br>- Video<br>- PDFs with optionally non-textual data | Yes            | Google    | Gemini API                                                  |
-| GPT-4o<br>GPT-4o Mini                                                                                       | 128,000                            | Images only                                                                      | No             | OpenAI    | OpenAI API Platform<br>OpenRouter<br>Custom OpenAI Endpoint |
-| Claude 3.5 Sonnet v2<br>Claude 3.5 Sonnet v1<br>Claude 3 Haiku                                              | 200,000                            | Images only                                                                      | No             | Anthropic | Anthropic API<br>OpenRouter                                 |
-| Mistral Large v2                                                                                            | 128,000                            | No                                                                               | No             | Mistral   | La Platforme<br>OpenRouter                                  |
-| Mixtral 8x7B                                                                                                | 32,000                             | No                                                                               | No             | Mistral   | La Platforme<br>OpenRouter                                  |
-| Codestral                                                                                                   | 32,000                             | No                                                                               | No             | Mistral   | La Platforme                                                |
+## Table comparison
+| Models                                                                                                                | Context size                       | Supports file attachments                                                        | Supports tools | Provider  | Endpoint                                                          |
+|-----------------------------------------------------------------------------------------------------------------------|------------------------------------|----------------------------------------------------------------------------------|----------------|-----------|-------------------------------------------------------------------|
+| - Gemini 1.5 Pro<br>- Gemini 1.5 Flash<br>- Gemini 1.5 Pro (001)<br>- Gemini 1.5 Flash (001)<br>- Gemini 1.5 Flash 8B | Pro: 2,000,000<br>Flash: 1,000,000 | Yes<br>- Images<br>- Audio<br>- Video<br>- PDFs with optionally non-textual data<br>- Source files (py, js, html, md, txt) | Yes            | Google    | Gemini API                                                        |
+| - GPT-4o<br>- GPT-4o Mini                                                                                             | 128,000                            | Images only                                                                      | No             | OpenAI    | - OpenAI API Platform<br>- OpenRouter<br>- Custom OpenAI Endpoint |
+| - Claude 3.5 Sonnet v2<br>- Claude 3.5 Sonnet v1<br>- Claude 3 Haiku                                                  | 200,000                            | Images only                                                                      | No             | Anthropic | - Anthropic API<br>- OpenRouter                                   |
+| Mistral Large v2                                                                                                      | 128,000                            | No                                                                               | No             | Mistral   | - La Platforme<br>- OpenRouter                                    |
+| Mixtral 8x7B                                                                                                          | 32,000                             | No                                                                               | No             | Mistral   | - La Platforme<br>- OpenRouter                                    |
+| Codestral                                                                                                             | 32,000                             | No                                                                               | No             | Mistral   | La Platforme                                                      |
