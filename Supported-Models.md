@@ -57,10 +57,18 @@ Claude 3.5 Sonnet and 3.5 Sonnet (New) offers wide range of capabilities includi
 - Image analysis tasks
 
 Available model versions:
-- `claude-3-5-sonnet-latest` - Points to the latest version with `-latest` prefix.
 - `claude-3-5-sonnet-20241022` - Latest upgraded version of the 3.5 Sonnet, aliased with the `-latest` prefix.
 - `claude-3-5-sonnet-20240620` - The original version of 3.5 Sonnet.
+- `claude-3-5-haiku-20241022` - The smaller model of Claude 3.5 family surpassing Claude 3 Haiku
 - `claude-3-haiku` - Points to latest `20240307` prefix.
+
+### XAI Grok
+Grok 2 is a frontier language model that is on parity with GPT-4o, Claude 3.5 Sonnet, and LLaMA 405B. Try X.AI's Grok Models right within Jakey without buying a Twitter X premium plus badge endorsed subscription.
+
+Keep in mind that the capabilities are the same as other frontier language models, as end users don't narrowly compare other flagship LLMs in terms of performance.
+
+Available model versions:
+- `grok-beta` - As of writing 11/5/2024 this is the only model available based on Grok 2. In this version, it doesn't have image capabilities, however vision models are onset next week and transition should be smooth as enabling the vision capabilities to Grok.
 
 ### Mistral
 Jakey offers mistral models and its superior for language and coding specific tasks as well of its reasoning capabilities but it remains on-par with other commercial models like GPT-4o and outclassed by Claude 3.5 sonnet
@@ -74,11 +82,12 @@ Available model versions:
 - `codestral-latest`
 
 ## Table comparison
-| Models                                                                                                                | Context size                       | Supports file attachments                                                        | Supports tools | Provider  | Endpoint                                                          |
-|-----------------------------------------------------------------------------------------------------------------------|------------------------------------|----------------------------------------------------------------------------------|----------------|-----------|-------------------------------------------------------------------|
+| Models                                                                                                                | Context size                       | Supports file attachments                                                                                                  | Supports tools | Provider  | Endpoint                                                          |
+|-----------------------------------------------------------------------------------------------------------------------|------------------------------------|----------------------------------------------------------------------------------------------------------------------------|----------------|-----------|-------------------------------------------------------------------|
 | - Gemini 1.5 Pro<br>- Gemini 1.5 Flash<br>- Gemini 1.5 Pro (001)<br>- Gemini 1.5 Flash (001)<br>- Gemini 1.5 Flash 8B | Pro: 2,000,000<br>Flash: 1,000,000 | Yes<br>- Images<br>- Audio<br>- Video<br>- PDFs with optionally non-textual data<br>- Source files (py, js, html, md, txt) | Yes            | Google    | Gemini API                                                        |
-| - GPT-4o<br>- GPT-4o Mini                                                                                             | 128,000                            | Images only                                                                      | No             | OpenAI    | - OpenAI API Platform<br>- OpenRouter<br>- Custom OpenAI Endpoint |
-| - Claude 3.5 Sonnet v2<br>- Claude 3.5 Sonnet v1<br>- Claude 3 Haiku                                                  | 200,000                            | Images only                                                                      | No             | Anthropic | - Anthropic API<br>- OpenRouter                                   |
-| Mistral Large v2                                                                                                      | 128,000                            | No                                                                               | No             | Mistral   | - La Platforme<br>- OpenRouter                                    |
-| Mixtral 8x7B                                                                                                          | 32,000                             | No                                                                               | No             | Mistral   | - La Platforme<br>- OpenRouter                                    |
-| Codestral                                                                                                             | 32,000                             | No                                                                               | No             | Mistral   | La Platforme                                                      |
+| - GPT-4o<br>- GPT-4o Mini                                                                                             | 128,000                            | Images only                                                                                                                | No             | OpenAI    | - OpenAI API Platform<br>- OpenRouter<br>- Custom OpenAI Endpoint |
+| - Claude 3.5 Sonnet v2<br>- Claude 3.5 Sonnet v1<br>- Claude 3.5 Haiku<br>- Claude 3 Haiku                            | 200,000                            | Images only (except Claude 3.5 Haiku)                                                                                      | No             | Anthropic | - Anthropic API<br>- OpenRouter                                   |
+| Grok (grok-beta)                                                                                                      | 128,000                            | No                                                                                                                         | No             | XAI       | XAI Console                                                       |
+| Mistral Large v2                                                                                                      | 128,000                            | No                                                                                                                         | No             | Mistral   | - La Platforme<br>- OpenRouter                                    |
+| Mixtral 8x7B                                                                                                          | 32,000                             | No                                                                                                                         | No             | Mistral   | - La Platforme<br>- OpenRouter                                    |
+| Codestral                                                                                                             | 32,000                             | No                                                                                                                         | No             | Mistral   | La Platforme                                                      |
