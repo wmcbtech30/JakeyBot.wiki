@@ -1,8 +1,8 @@
 *This can subject to change*
 
-Jakey offers variety of models from Google, as well as other providers such as OpenAI, Mistral, Anthropic, through OpenRouter proxies and more. Understand these models properties such as its hosting origin, model support, and use cases.
+Jakey offers variety of models from Google, as well as other providers such as OpenAI, Mistral, Anthropic, through OpenRouter proxies and more. Understand these models' properties such as its hosting origin, model support, and use cases.
 
-Currently Jakey supports models that is using commercially managed APIs, supports caching, and lower pricing. You can also provide your own API keys within the `dev.env` file or through environment variables according to the documentation of the SDK.
+Currently Jakey supports models that is using serverless APIs, supports caching, and lower pricing. You can also provide your own API keys within the `dev.env` file or through environment variables according to the documentation of the SDK.
 
 It uses LiteLLM for simplified model management and unified inferencing without the need of installing per-model SDKs, while Gemini uses the official SDK.
 OpenAI, Anthropic, Mistral models supports OpenRouter proxies when set and provided the provider API keys are not set.
