@@ -18,8 +18,8 @@ Please see the [table comparison](#table_comparison) below to see the breakthrou
 ## Available Jakey Models
 The following models are available for use with Jakey, keep in mind that some models have its own limitations so choose what's best for your needs.
 
-### Gemini 1.5
-Gemini 1.5 Pro and Flash offers the longest context window with balanced intelligence and speed with 1-2 million input tokens. This is the default model Jakey uses due to versatility. Here you can use Jakey with the following use cases:
+### Gemini
+Gemini 1.5 and 2.0 models offers the longest context window with balanced intelligence and speed with 1-2 million input tokens. This is the default model Jakey uses due to versatility. Here you can use Jakey with the following use cases:
 - Analyze long and complex PDFs complete with images and retains its fidelity utilizing for the model to see, with long context
 - Get specific excerpts of a certain video clip
 - Transcribe or describe audio files with fraction of speed
@@ -27,11 +27,15 @@ Gemini 1.5 Pro and Flash offers the longest context window with balanced intelli
 - Creative writing tasks
 
 Available model versions:
+- `gemini-2.0-flash-exp`
 - `gemini-1.5-pro-002`
 - `gemini-1.5-flash-002`
 - `gemini-1.5-flash-8b`
 - `gemini-1.5-pro-001`
 - `gemini-1.5-flash-001`
+- `gemini-exp-1121`
+- `gemini-exp-1206`
+- `learnlm-1.5-pro-experimental`
 
 ### GPT-4o
 GPT-4o offers the intelligence of GPT-4 and GPT-4 turbo (on par with Gemini 1.5 Flash May 2024 version for mini) with multimodal capabilities with a fraction of a price, in this version as opposed to the ChatGPT version of these models, it supports full 128K context window with multimodalities for both models, unlike the Free and Plus versions of ChatGPT where it is downscaled to 32K soft limit for input tokens. You can use this model with certain use cases such as:
