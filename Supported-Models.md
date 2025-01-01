@@ -1,11 +1,10 @@
 *This can subject to change*
 
-Jakey offers variety of models from Google, as well as other providers such as OpenAI, Mistral, Anthropic, through OpenRouter proxies and more. Understand these models' properties such as its hosting origin, model support, and use cases.
+Jakey offers variety of models from Google, as well as other providers such as OpenAI, Mistral, Anthropic, and more models with OpenRouter proxies. Understand these models' properties such as its hosting origin, model support, and use cases.
 
 Currently Jakey supports models that is using serverless APIs, supports caching, and lower pricing. You can also provide your own API keys within the `dev.env` file or through environment variables according to the documentation of the SDK.
 
 It uses LiteLLM for simplified model management and unified inferencing without the need of installing per-model SDKs, while Gemini uses the official SDK.
-OpenAI, Anthropic, Mistral models supports OpenRouter proxies when set and provided the provider API keys are not set.
 
 To see the models live, use `/model list` command and set the default model with `/model set` command when using the Jakey @ experience
 
@@ -23,10 +22,13 @@ Gemini 1.5 and 2.0 models offers the longest context window with balanced intell
 - Analyze long and complex PDFs complete with images and retains its fidelity utilizing for the model to see, with long context
 - Get specific excerpts of a certain video clip
 - Transcribe or describe audio files with fraction of speed
-- Chat tasks that require attention and memory retention
+- Chat tasks that require longer memory retention
 - Creative writing tasks
+- Understand both 2D and 3D images and utilize spatial understanding capabilities (Gemini 2.0)
 
 Available model versions:
+- `gemini-exp-1206`
+- `gemini-2.0-flash-thinking-exp-1219`
 - `gemini-2.0-flash-exp`
 - `gemini-1.5-pro-002`
 - `gemini-1.5-flash-002`
@@ -34,7 +36,6 @@ Available model versions:
 - `gemini-1.5-pro-001`
 - `gemini-1.5-flash-001`
 - `gemini-exp-1121`
-- `gemini-exp-1206`
 - `learnlm-1.5-pro-experimental`
 
 ### GPT-4o
@@ -62,7 +63,6 @@ Claude 3.5 Sonnet and 3.5 Sonnet (New) offers wide range of capabilities includi
 
 Available model versions:
 - `claude-3-5-sonnet-20241022` - Latest upgraded version of the 3.5 Sonnet, aliased with the `-latest` prefix.
-- `claude-3-5-sonnet-20240620` - The original version of 3.5 Sonnet.
 - `claude-3-5-haiku-20241022` - The smaller model of Claude 3.5 family surpassing Claude 3 Haiku
 - `claude-3-haiku` - Points to latest `20240307` prefix.
 
@@ -72,7 +72,7 @@ Grok 2 is a frontier language model that is on parity with GPT-4o, Claude 3.5 So
 Keep in mind that the capabilities are the same as other frontier language models, as end users don't narrowly compare other flagship LLMs in terms of performance.
 
 Available model versions:
-- `grok-beta` - As of writing 11/5/2024 this is the only model available based on Grok 2. In this version, it doesn't have image capabilities, however vision models are onset next week and transition should be smooth as enabling the vision capabilities to Grok.
+- `grok-2-vision-1212`
 
 ### Mistral
 Jakey offers mistral models and its superior for language and coding specific tasks as well of its reasoning capabilities but it remains on-par with other commercial models like GPT-4o and outclassed by Claude 3.5 sonnet
@@ -81,17 +81,4 @@ Jakey offers mistral models and its superior for language and coding specific ta
 - Get help with coding and draft code
 
 Available model versions:
-- `mistral-large-2407`
-- `open-mixtral-8x7b`
-- `codestral-latest`
-
-## Table comparison
-| Models                                                                                                                | Context size                       | Supports file attachments                                                                                                  | Supports tools | Provider  | Endpoint                                                          |
-|-----------------------------------------------------------------------------------------------------------------------|------------------------------------|----------------------------------------------------------------------------------------------------------------------------|----------------|-----------|-------------------------------------------------------------------|
-| - Gemini 1.5 Pro<br>- Gemini 1.5 Flash<br>- Gemini 1.5 Pro (001)<br>- Gemini 1.5 Flash (001)<br>- Gemini 1.5 Flash 8B | Pro: 2,000,000<br>Flash: 1,000,000 | Yes<br>- Images<br>- Audio<br>- Video<br>- PDFs with optionally non-textual data<br>- Source files (py, js, html, md, txt) | Yes            | Google    | Gemini API                                                        |
-| - GPT-4o<br>- GPT-4o Mini                                                                                             | 128,000                            | Images only                                                                                                                | No             | OpenAI    | - OpenAI API Platform<br>- OpenRouter<br>- Custom OpenAI Endpoint |
-| - Claude 3.5 Sonnet v2<br>- Claude 3.5 Sonnet v1<br>- Claude 3.5 Haiku<br>- Claude 3 Haiku                            | 200,000                            | Images only (except Claude 3.5 Haiku)                                                                                      | No             | Anthropic | - Anthropic API<br>- OpenRouter                                   |
-| Grok (grok-beta)                                                                                                      | 128,000                            | No                                                                                                                         | No             | XAI       | XAI Console                                                       |
-| Mistral Large v2                                                                                                      | 128,000                            | No                                                                                                                         | No             | Mistral   | - La Platforme<br>- OpenRouter                                    |
-| Mixtral 8x7B                                                                                                          | 32,000                             | No                                                                                                                         | No             | Mistral   | - La Platforme<br>- OpenRouter                                    |
-| Codestral                                                                                                             | 32,000                             | No                                                                                                                         | No             | Mistral   | La Platforme                                                      |
+- `pixtral-large-latest`
