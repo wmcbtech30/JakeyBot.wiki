@@ -24,7 +24,9 @@ Gemini 1.5 and 2.0 models offers the longest context window with balanced intell
 - Transcribe or describe audio files with fraction of speed
 - Chat tasks that require longer memory retention
 - Creative writing tasks
+- Solve complex math problems
 - Understand both 2D and 3D images and utilize spatial understanding capabilities (Gemini 2.0)
+- Roleplay and strong instruction following (Gemini 2.0)
 
 Available model versions:
 - `gemini-exp-1206`
@@ -82,3 +84,13 @@ Jakey offers mistral models and its superior for language and coding specific ta
 
 Available model versions:
 - `pixtral-large-latest`
+
+### OpenRouter
+Access more models by setting `openrouter` as a model using `/model set:` command
+
+If you don't provide model name `model_provider/model_id` it will fallback to `openai/gpt-4o-mini`. However you can always get and set models from https://openrouter.ai/models
+
+Vision models are also supported natively such as Grok 2, Gemini 1.5, GPT-4o, Pixtral, and more.
+
+Recommended models to try
+- `deepseek/deepseek-chat` aka DeepSeek v3 - Cost effective coding model that is on parity with Claude 3.5 Sonnet
