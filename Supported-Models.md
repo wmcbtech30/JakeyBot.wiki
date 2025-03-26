@@ -18,38 +18,31 @@ Please see the [table comparison](#table_comparison) below to see the breakthrou
 The following models are available for use with Jakey, keep in mind that some models have its own limitations so choose what's best for your needs.
 
 ### Gemini
-Gemini 1.5 and 2.0 models offers the longest context window with balanced intelligence and speed with 1-2 million input tokens. This is the default model Jakey uses due to versatility. Here you can use Jakey with the following use cases:
+Gemini models offer the longest context window with balanced intelligence and speed with 1-2 million input tokens. This is the default model Jakey uses due to versatility. Here you can use Jakey with the following use cases:
 - Analyze long and complex PDFs complete with images and retains its fidelity utilizing for the model to see, with long context
 - Get specific excerpts of a certain video clip
 - Transcribe or describe audio files with fraction of speed
 - Chat tasks that require longer memory retention
 - Creative writing tasks
 - Solve complex math problems
-- Understand both 2D and 3D images and utilize spatial understanding capabilities (Gemini 2.0)
-- Roleplay and strong instruction following (Gemini 2.0)
+- Understand both 2D and 3D images and utilize spatial understanding capabilities
+- Roleplay and strong instruction following
 
 Available model versions:
-- `gemini-exp-1206`
-- `gemini-2.0-flash-thinking-exp-1219`
-- `gemini-2.0-flash-exp`
-- `gemini-1.5-pro-002`
-- `gemini-1.5-flash-002`
-- `gemini-1.5-flash-8b`
-- `gemini-1.5-pro-001`
-- `gemini-1.5-flash-001`
-- `gemini-exp-1121`
+- `gemini-2.0-flash-thinking-exp-01-21`
+- `gemini-2.0-flash-001`
+` `gemini-2.0-flash-lite-001`
+- `gemini-2.5-pro-exp-03-25`
 - `learnlm-1.5-pro-experimental`
 
-### GPT-4o
-GPT-4o offers the intelligence of GPT-4 and GPT-4 turbo (on par with Gemini 1.5 Flash May 2024 version for mini) with multimodal capabilities with a fraction of a price, in this version as opposed to the ChatGPT version of these models, it supports full 128K context window with multimodalities for both models, unlike the Free and Plus versions of ChatGPT where it is downscaled to 32K soft limit for input tokens. You can use this model with certain use cases such as:
-- Get help with questions that requires broader knowledge
-- Analyze images
-- Draft certain types of data such as for content creation
-- Summarize and get insights of a certain topic
+### OpenAI
+OpenAI offers reasoning and non-reasoning multimodal models, enabling you to get work done ranging from every day to advanced chat tasks.
 
 Available model versions:
 - `gpt-4o` - points to `gpt-4o-2024-08-06`
 - `gpt-4o-mini` - `gpt-4o-mini-2024-07-18`
+- `o3-mini` (with medium reasoning effort)
+- `o1` (with medium reasoning effort)
 
 Currently GPT-4o only supports image inputs, with audio input and output coming soon.
 
@@ -64,20 +57,17 @@ Claude 3.5 Sonnet and 3.5 Sonnet (New) offers wide range of capabilities includi
 - Image analysis tasks
 
 Available model versions:
-- `claude-3-5-sonnet-20241022` - Latest upgraded version of the 3.5 Sonnet, aliased with the `-latest` prefix.
-- `claude-3-5-haiku-20241022` - The smaller model of Claude 3.5 family surpassing Claude 3 Haiku
-- `claude-3-haiku` - Points to latest `20240307` prefix.
+- `claude-3-5-sonnet-20241022` - Latest upgraded version of the 3.5 Sonnet also known as Claude 3.5 Sonnet v2.
+- `claude-3-7-sonnet-latest` - Anthropic's first and latest hybrid reasoning LLM, with slider controls to determine the number of tokens needed to be used for thinking responses.
 
 ### XAI Grok
-Grok 2 is a frontier language model that is on parity with GPT-4o, Claude 3.5 Sonnet, and LLaMA 405B. Try X.AI's Grok Models right within Jakey without buying a Twitter X premium plus badge endorsed subscription.
-
-Keep in mind that the capabilities are the same as other frontier language models, as end users don't narrowly compare other flagship LLMs in terms of performance.
+As of today writing 03/26/2025. Grok 3 is still not available on the API, for now, we offer latest multimodal Grok model.
 
 Available model versions:
 - `grok-2-vision-1212`
 
 ### Mistral
-Jakey offers mistral models and its superior for language and coding specific tasks as well of its reasoning capabilities but it remains on-par with other commercial models like GPT-4o and outclassed by Claude 3.5 sonnet
+Jakey offers mistral models and its superior for language and coding specific tasks as well of its reasoning capabilities, but it remains on-par with other commercial models like GPT-4o and outclassed by Claude 3.5 sonnet
 - Gather insights of specific information
 - Assist with natural language tasks that involves multilingual capabilities
 - Get help with coding and draft code
@@ -91,6 +81,3 @@ Access more models by setting `openrouter` as a model using `/model set:` comman
 If you don't provide model name `model_provider/model_id` it will fallback to `openai/gpt-4o-mini`. However you can always get and set models from https://openrouter.ai/models
 
 Vision models are also supported natively such as Grok 2, Gemini 1.5, GPT-4o, Pixtral, and more.
-
-Recommended models to try
-- `deepseek/deepseek-chat` aka DeepSeek v3 - Cost effective coding model that is on parity with Claude 3.5 Sonnet
